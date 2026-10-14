@@ -3,442 +3,565 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FashionHub</title>
-    <link rel="icon" type="logo" href="assets/icons/favicon.svg" />
+    <meta name="description" content="MFT Midterm project" />
+
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="style.css" />
+
+    <title>FashionHub</title>
   </head>
   <body>
     <header class="header">
-      <div class="left-header">
-        <a href="#" class="logo">
-          <img src="assets/icons/logo.svg" alt=" Logo" class="logo__img" />
-        </a>
+      <div class="header__brand">
+        <img
+          src="assets/images/logo.png"
+          alt="FashionHub logo"
+          class="header__logo"
+        />
 
-        <nav class="navbar">
-          <a href="#" class="navbar__link">Category</a>
-          <a href="#" class="navbar__link">Brand</a>
-          <a href="#" class="navbar__link">Contact</a>
-          <a href="#" class="navbar__link">FAQ</a>
+        <nav class="header__nav">
+          <a href="#category" class="nav__item">Category</a>
+          <a href="#brand" class="nav__item">Brand</a>
+          <a href="#contact" class="nav__item">Contact</a>
+          <a href="#FAQ" class="nav__item">FAQ</a>
         </nav>
       </div>
-      <div class="header-right">
-        <button class="icon-btn">
-          <img src="assets/icons/bag-red.svg" alt="bag-shop" />
+
+      <div class="header__controls">
+        <button
+          type="button"
+          aria-label="Shopping Cart"
+          class="header__cart-btn header__btn"
+        >
+          <img src="assets/icons/bag-brown.svg" alt="" />
+          <span class="header__cart-count">1</span>
         </button>
 
-        <button class="icon-btn">
-          <img src="assets/icons/notification.svg" alt="notif" />
+        <button
+          type="button"
+          aria-label="Notification"
+          class="header__notif-btn header__btn"
+        >
+          <img src="assets/icons/notification.svg" alt="" />
         </button>
 
-        <div class="profile">
-          <img src="assets/images/user-1.png" alt="Profile" />
-
-          <div class="profile-text">
-            <span>Good Morning!</span>
-            <strong>Scarlet Johnson</strong>
+        <div class="header__user">
+          <div class="header__user-image">
+            <img src="assets/images/user-1.png" alt="Scarlet Johnson" />
           </div>
+          <span class="header__greeting">Good Morning!</span>
+          <span class="header__user-name">Scarlet Johnson</span>
         </div>
       </div>
     </header>
 
-    <main class="container">
-      <div class="breadcrumb">
-        <a href="#">Home</a>
-
-        <a href="#">Fashion</a>
-
-        <a href="#">Products</a>
-
-        <a href="#">Skirts</a>
-
-        <a href="#">Coast Dress</a>
-      </div>
-
-      <section class="product">
-        <div class="product-gallery">
-          <div class="main-image">
-            <a href="#">
-              <img src="assets/images/product-1.png" alt="Coast Dress" />
-            </a>
+    <main>
+      <section class="hero">
+        <div class="hero__gallery">
+          <div class="hero__gallery-item hero__gallery-item--banner">
+            <img src="assets/images/product-1.png" alt="Product 1" />
           </div>
-
-          <div class="thumbnail-container">
-            <div class="thumbnail active">
-              <a href="#">
-                <img src="assets/images/product-2.png" alt="" />
-              </a>
-            </div>
-
-            <div class="thumbnail">
-              <a href="#">
-                <img src="assets/images/product-3.png" alt="" />
-              </a>
-            </div>
-
-            <div class="thumbnail">
-              <a href="#">
-                <img src="assets/images/product-4.png" alt="" />
-              </a>
-            </div>
-
-            <div class="thumbnail">
-              <a href="#">
-                <img src="assets/images/product-5.png" alt="" />
-              </a>
-            </div>
+          <div class="hero__gallery-item">
+            <img src="assets/images/product-2.png" alt="Product 2" />
+          </div>
+          <div class="hero__gallery-item">
+            <img src="assets/images/product-3.png" alt="Product 3" />
+          </div>
+          <div class="hero__gallery-item">
+            <img src="assets/images/product-4.png" alt="Product 4" />
+          </div>
+          <div class="hero__gallery-item">
+            <img src="assets/images/product-5.png" alt="Product 5" />
           </div>
         </div>
 
-        <div class="product-info">
-          <div class="product-heading">
-            <div>
-              <h1>Coast Dress</h1>
+        <div class="product">
+          <div class="breadcrumb">
+            <span class="breadcrumb__item">Home</span>
+            <img src="assets/icons/arrow-right-gray.svg" alt="/" />
+            <span class="breadcrumb__item">Fashion</span>
+            <img src="assets/icons/arrow-right-gray.svg" alt="/" />
+            <span class="breadcrumb__item">Products</span>
+            <img src="assets/icons/arrow-right-gray.svg" alt="/" />
+            <span class="breadcrumb__item">Skirts</span>
+            <img src="assets/icons/arrow-right-gray.svg" alt="/" />
+            <span class="breadcrumb__current">Coast Dress</span>
+          </div>
 
-              <p>Breezy, versatile, seaside ready style</p>
+          <div class="product__info-actions">
+            <div class="product__info">
+              <h1 class="product__title">Coast Dress</h1>
+              <span class="product__subtitle"
+                >Breezy, versatile, seaside ready style</span
+              >
             </div>
 
-            <div class="product-actions">
-              <button class="like">
+            <div class="product__actions">
+              <button
+                type="button"
+                aria-label="Like product"
+                class="product__action--like"
+              >
                 <img src="assets/icons/heart.svg" alt="" />
-                109
+                <span class="product__likes-count">109</span>
               </button>
 
-              <button>
+              <button
+                type="button"
+                aria-label="Save product"
+                class="product__action"
+              >
                 <img src="assets/icons/archive.svg" alt="" />
               </button>
 
-              <button>
-                <img src="assets/icons/share.svg" alt="" />
+              <button
+                type="button"
+                aria-label="Share product"
+                class="product__action"
+              >
+                <img src="assets/icons/share.svg" alt="Share icon" />
               </button>
             </div>
           </div>
 
-          <div class="divider"></div>
-
-          <div class="price-section">
-            <div class="price">
-              <h2>$710.99</h2>
-              <del>$799.99</del>
+          <div class="product__price-rate">
+            <div class="product__price">
+              <h2 class="product__price-current">$710.99</h2>
+              <span class="product__price-original">$799.99</span>
             </div>
 
-            <div class="rating">
-              <div class="rating-top">
-                <span class="rating-number">
-                  <img src="assets/icons/star.svg" alt="" />
-                  4.8
-                </span>
-
-                <span class="reviews">
-                  <img src="assets/icons/message.svg" alt="" />
-                  67 Reviews
-                </span>
+            <div class="product__rate">
+              <div class="product__rank">
+                <img src="assets/icons/star.svg" alt="Star icon" />
+                <span class="product__rank-value">4.8</span>
               </div>
-              <small>
-                <strong class="percent"> 93% </strong> of buyers have
-                recommended this.
-              </small>
-            </div>
-          </div>
-          <div class="divider"></div>
 
-          <div class="option-section">
-            <p class="choose-color">Choose a Color</p>
+              <div class="product__reviews">
+                <img src="assets/icons/message.svg" alt="Reviews icon" />
+                <span class="product__reviews-count">67 Reviews</span>
+              </div>
 
-            <div class="colors">
-              <button class="color color-selected"></button>
-              <button class="color color-green"></button>
-              <button class="color color-blue"></button>
-              <button class="color color-pink"></button>
-              <button class="color color-dark-green"></button>
-              <button class="color color-red"></button>
+              <p class="product__recommendation">
+                <span class="product__recommendation-percent">93%</span> of
+                buyers have recommended this.
+              </p>
             </div>
           </div>
 
-          <div class="option-section">
-            <p class="choose-size">Choose a Size</p>
+          <div class="product__colors">
+            <h3 class="product__colors-title">Choose a Color</h3>
 
-            <div class="sizes">
-              <label>
-                <input type="radio" name="size" checked />
-                <span>Small</span>
-              </label>
+            <div class="product__colors-list">
+              <button
+                type="button"
+                aria-label="Color #ecdecc"
+                class="product__color product__color--ecdecc"
+              >
+                <span class="product__color-swatch"></span>
+              </button>
 
-              <label>
-                <input type="radio" name="size" />
-                <span>Medium</span>
-              </label>
+              <button
+                type="button"
+                aria-label="Color #bbd278"
+                class="product__color product__color--bbd278"
+              >
+                <span aria-hidden="true" class="product__color-swatch"></span>
+              </button>
 
-              <label>
-                <input type="radio" name="size" />
-                <span>Large</span>
-              </label>
+              <button
+                type="button"
+                aria-label="Color #bbc1f8"
+                class="product__color product__color--bbc1f8"
+              >
+                <span aria-hidden="true" class="product__color-swatch"></span>
+              </button>
 
-              <label>
-                <input type="radio" name="size" />
-                <span>Extra Large</span>
-              </label>
+              <button
+                type="button"
+                aria-label="Color #ffaad9"
+                class="product__color product__color--ffaad9"
+              >
+                <span aria-hidden="true" class="product__color-swatch"></span>
+              </button>
 
-              <label>
-                <input type="radio" name="size" />
-                <span>XXL</span>
-              </label>
+              <button
+                type="button"
+                aria-label="Color #98c185"
+                class="product__color product__color--98c185"
+              >
+                <span aria-hidden="true" class="product__color-swatch"></span>
+              </button>
+
+              <button
+                type="button"
+                aria-label="Color #ffb6b6"
+                class="product__color product__color--ffb6b6"
+              >
+                <span aria-hidden="true" class="product__color-swatch"></span>
+              </button>
             </div>
           </div>
 
-          <div class="cart-section">
-            <div class="quantity">
-              <button>-</button>
+          <div class="product__sizes">
+            <h3 class="product__sizes-title">Choose a Size</h3>
 
-              <span>5</span>
+            <div class="product__size-list">
+              <button
+                type="button"
+                class="product__size product__size--selected"
+              >
+                <span class="product__size-radio">
+                  <span class="product__size-indicator"></span>
+                </span>
+                <span class="product__size-title">Small</span>
+              </button>
 
-              <button>+</button>
+              <button type="button" class="product__size">
+                <span aria-hidden="true" class="product__size-radio">
+                  <span class="product__size-indicator"></span>
+                </span>
+                <span class="product__size-title">Medium</span>
+              </button>
+
+              <button type="button" class="product__size">
+                <span aria-hidden="true" class="product__size-radio">
+                  <span class="product__size-indicator"></span>
+                </span>
+                <span class="product__size-title">Large</span>
+              </button>
+
+              <button type="button" class="product__size">
+                <span aria-hidden="true" class="product__size-radio">
+                  <span class="product__size-indicator"></span>
+                </span>
+                <span class="product__size-title">Extra Large</span>
+              </button>
+
+              <button type="button" class="product__size">
+                <span aria-hidden="true" class="product__size-radio">
+                  <span class="product__size-indicator"></span>
+                </span>
+                <span class="product__size-title">XXL</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="product__actions-panel">
+            <div class="product__quantity">
+              <button
+                type="button"
+                aria-label="Decrease quantity"
+                class="product__quantity-btn"
+              >
+                <img src="assets/icons/minus.svg" alt="" />
+              </button>
+
+              <span class="product__quantity-value">5</span>
+
+              <button
+                type="button"
+                aria-label="Increase quantity"
+                class="product__quantity-btn"
+              >
+                <img src="assets/icons/add.svg" alt="" />
+              </button>
             </div>
 
-            <button class="add-cart">
+            <button type="button" class="product__add-to-cart">
               <img src="assets/icons/bag-white.svg" alt="" />
-              Add To Cart
+              <span class="product__add-to-cart-text">Add To Cart</span>
             </button>
           </div>
 
-          <div class="delivery">
-            <div class="delivery-item">
-              <div class="delivery-icon">
-                <img src="assets/icons/truck.svg" alt="" />
-              </div>
-
-              <div>
-                <h3>Free Delivery</h3>
-
-                <p>
-                  Enter your Postal code for Delivery Availability.
-                  <a href="#">Details</a>
-                </p>
-              </div>
+          <div class="product__features">
+            <div class="product__feature">
+              <img src="assets/icons/truck.svg" alt="" />
+              <h4 class="product__feature-title">Free Delivery</h4>
+              <p class="product__feature-link">
+                Enter your Postal code for Delivery Availability.
+              </p>
             </div>
 
-            <div class="delivery-item">
-              <div class="delivery-icon">
-                <img src="assets/icons/bag-red.svg" alt="" />
-              </div>
-
-              <div>
-                <h3>Return Delivery</h3>
-
-                <p>
-                  Free 30 Day Delivery Return.
-                  <a href="#">Details</a>
-                </p>
-              </div>
+            <div class="product__feature">
+              <img src="assets/icons/bag-red.svg" alt="" />
+              <h4 class="product__feature-title">Return Delivery</h4>
+              <p class="product__feature-link">Free 30 days Delivery Return.</p>
             </div>
           </div>
         </div>
       </section>
     </main>
-    <section class="reviews-section">
-      <div class="reviews">
-        <h2 class="section-title">Reviews</h2>
+    <section class="reviews" id="reviews">
+      <h2 class="reviews__title">Reviews</h2>
 
-        <div class="review">
-          <div class="review-top">
-            <img
-              src="assets/images/user-2.png"
-              class="review-avatar"
-              alt="Annie Stanley"
-            />
-
-            <div class="review-info">
-              <div class="review-name">
-                Annie Stanley
-                <span>3 Days ago</span>
+      <div class="reviews__items">
+        <div class="reviews__item reviews__item--first">
+          <img
+            src="assets/images/user-2.png"
+            alt="user"
+            class="reviews__avatar"
+          />
+          <div class="reviews__content">
+            <div class="reviews__header">
+              <div class="reviews__author">
+                <h4 class="reviews__author-name">Annie Stanley</h4>
+                <p class="reviews__date">3 Days ago</p>
               </div>
 
-              <div class="stars">★★★★★</div>
+              <div class="reviews__stars">
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+              </div>
             </div>
-          </div>
 
-          <div class="review-content">
-            <span>Great Product</span>
+            <div class="reviews__txt">
+              <h4 class="reviews__txt-title">Great Product</h4>
+              <p class="reviews__desc">
+                I was surprised by how soft and comfortable the fabric feels.
+                The dress fits perfectly and looks even better in person —
+                totally worth the price!
+              </p>
+            </div>
 
-            <p>
-              I was surprised by how soft and comfortable the fabric feels. The
-              dress fits perfectly and looks even better in person — totally
-              worth the price!
-            </p>
+            <div class="reviews__actions">
+              <button class="reviews__btn reviews__btn--like">
+                <img src="assets/icons/like.svg" alt="like" />
+                <span>Like</span>
+              </button>
 
-            <div class="review-actions">
-              <button>♡ Like</button>
-              <button class="reply">Reply</button>
+              <button class="reviews__btn reviews__btn--reply">
+                <span>Reply</span>
+              </button>
             </div>
           </div>
         </div>
 
-        <div class="review">
-          <div class="review-top">
-            <img
-              src="assets/images/user-3.png"
-              class="review-avatar"
-              alt="Amelie Cooper"
-            />
-
-            <div class="review-info">
-              <div class="review-name">
-                Amelie Cooper
-                <span>3 Days ago</span>
+        <div class="reviews__item">
+          <img
+            src="assets/images/user-3.png"
+            alt="user"
+            class="reviews__avatar"
+          />
+          <div class="reviews__content">
+            <div class="reviews__header">
+              <div class="reviews__author">
+                <h4 class="reviews__author-name">Amelie Cooper</h4>
+                <p class="reviews__date">3 Days ago</p>
               </div>
 
-              <div class="stars">★★★★★</div>
+              <div class="reviews__stars">
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+                <img src="assets/icons/star-bold.svg" alt="star" />
+              </div>
             </div>
-          </div>
 
-          <div class="review-content">
-            <span>The best product In Market</span>
+            <div class="reviews__txt">
+              <h4 class="reviews__txt-title">The best product In Market</h4>
+              <p class="reviews__desc">
+                The blouse arrived quickly and the quality is amazing. The
+                stitching is neat, colors are vibrant, and it feels really
+                elegant when worn. I'll definitely buy again!
+              </p>
+            </div>
 
-            <p>
-              The blouse arrived quickly and the quality is amazing. The
-              stitching is neat, colors are vibrant, and it feels really elegant
-              when worn. I'll definitely buy again!
-            </p>
+            <div class="reviews__actions">
+              <button class="reviews__btn reviews__btn--like">
+                <img src="assets/icons/like.svg" alt="like" />
+                <span>Like</span>
+              </button>
 
-            <div class="review-actions">
-              <button>♡ Like</button>
-              <button class="reply">Reply</button>
+              <button class="reviews__btn reviews__btn--reply">
+                <span>Reply</span>
+              </button>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="write-review">
-        <h2 class="section-title">Write a Review</h2>
+    <section class="submit-review">
+      <h2 class="submit-review__title">Write a Review</h2>
 
-        <form>
-          <label for="review-title">Review Title</label>
+      <form action="" class="review-form">
+        <div class="review-form__group">
+          <label for="title" class="review-form__label">Review Title</label>
+          <input
+            type="text"
+            id="title"
+            class="review-form__input"
+            placeholder="Great Products"
+          />
+        </div>
 
-          <input type="text" id="review-title" placeholder="Great Products" />
+        <div class="review-form__group">
+          <label for="content" class="review-form__label">Review Content</label>
+          <textarea
+            id="content"
+            class="review-form__textarea"
+            placeholder="I ordered a summer dress from this boutique and absolutely loved it. The fabric is soft and light, perfect for warm days, and the fit was exactly as described. What impressed me most was the attention to detail — from the fine stitching to the beautiful packaging. It feels like each piece is made with care. I’ve already recommended the store to a few friends!"
+          ></textarea>
+        </div>
 
-          <label for="review-content">Review Content</label>
+        <button type="submit" class="review-form__button">Submit Review</button>
+      </form>
+    </section>
 
-          <textarea id="review-content">
- I ordered a summer dress from this boutique and absolutely loved it. The fabric is soft and light, perfect for warm days, and the fit was exactly as described. What impressed me most was the attention to detail — from the fine stitching to the beautiful packaging. It feels like each piece is made with care. I’ve already recommended the store to a few friends!></textarea
-          >
-          <button type="submit" class="submit-review">Submit Review</button>
-        </form>
-      </div>
+    <section class="similar-items">
+      <h2 class="similar-items__title">Similar Items You Might Also Like</h2>
 
-      <div class="similar-items">
-        <h2 class="section-title">Similar Items You Might Also Like</h2>
-
-        <div class="products-wrapper">
-          <button class="slider-arrow left-arrow">‹</button>
-
-          <div class="products">
-            <div class="product-card">
-              <div class="product-image">
-                <a href="">
-                  <img src="assets/images/product-6.png" alt="Cotton Slip" />
-                </a>
-                <button class="heart">♡</button>
-              </div>
-
-              <div class="product-info">
-                <h3>Cotton Slip</h3>
-                <strong>$859.00</strong>
-
-                <p>6 types of skirts available</p>
-
-                <div class="product-rating">
-                  <span>★★★★★</span>
-                  <small>(132)</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="product-card">
-              <div class="product-image">
-                <a href="">
-                  <img src="assets/images/product-7.png" alt="Seaside Wrap" />
-                </a>
-                <button class="heart">♡</button>
-              </div>
-
-              <div class="product-info">
-                <h3>Seaside Wrap</h3>
-                <strong>$679.00</strong>
-
-                <p>6 types of skirts available</p>
-
-                <div class="product-rating">
-                  <span>★★★★★</span>
-                  <small>(155)</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="product-card">
-              <div class="product-image">
-                <a href="">
-                  <img src="assets/images/product-8.png" alt="Breeze A-Line" />
-                </a>
-                <button class="heart">♡</button>
-              </div>
-
-              <div class="product-info">
-                <h3>Breeze A-Line</h3>
-                <strong>$529.00</strong>
-
-                <p>6 types of skirts available</p>
-
-                <div class="product-rating">
-                  <span>★★★★★</span>
-                  <small>(174)</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="product-card">
-              <div class="product-image">
-                <a href="">
-                  <img src="assets/images/product-9.png" alt="Linen Flow" />
-                </a>
-                <button class="heart">♡</button>
-              </div>
-
-              <div class="product-info">
-                <h3>Linen Flow</h3>
-                <strong>$999.00</strong>
-
-                <p>6 types of skirts available</p>
-
-                <div class="product-rating">
-                  <span>★★★★★</span>
-                  <small>(238)</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="product-card">
-              <div class="product-image">
-                <a href="">
-                  <img src="assets/images/product-10.png" alt="Sunray Skirt" />
-                </a>
-                <button class="heart">♡</button>
-              </div>
-
-              <div class="product-info">
-                <h3>Sunray Skirt</h3>
-                <strong>$749.00</strong>
-
-                <p>6 types of skirts available</p>
-
-                <div class="product-rating">
-                  <span>★★★★★</span>
-                  <small>(146)</small>
-                </div>
-              </div>
-            </div>
+      <div class="similar-items__cards">
+        <article class="product-card">
+          <div class="product-card__image-container">
+            <img
+              src="assets/images/product-6.png"
+              alt="Cotton Slip"
+              class="product-card__img"
+            />
+            <button
+              type="button"
+              class="product-card__wishlist"
+              aria-label="like"
+            >
+              <img src="assets/icons/heart.svg" alt="like" />
+            </button>
           </div>
 
-          <button class="slider-arrow right-arrow">›</button>
-        </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">Cotton Slip</h3>
+            <span class="product-card__price">$859.00</span>
+            <p class="product-card__count">6 types of skirts available</p>
+            <div class="product-card__rating">
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <span class="reviews-count">(132)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-container">
+            <img
+              src="assets/images/product-7.png"
+              alt="Cotton Slip"
+              class="product-card__img"
+            />
+            <button class="product-card__wishlist" aria-label="like">
+              <img src="assets/icons/heart.svg" alt="like" />
+            </button>
+          </div>
+
+          <div class="product-card__info">
+            <h3 class="product-card__name">Seaside Wrap</h3>
+            <span class="product-card__price">$679.00</span>
+            <p class="product-card__count">6 types of skirts available</p>
+            <div class="product-card__rating">
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <span class="reviews-count">(155)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-container">
+            <img
+              src="assets/images/product-8.png"
+              alt="Cotton Slip"
+              class="product-card__img"
+            />
+            <button class="product-card__wishlist" aria-label="like">
+              <img src="assets/icons/heart.svg" alt="like" />
+            </button>
+          </div>
+
+          <div class="product-card__info">
+            <h3 class="product-card__name">Breeze A-Line</h3>
+            <span class="product-card__price">$529.00</span>
+            <p class="product-card__count">6 types of skirts available</p>
+            <div class="product-card__rating">
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <span class="reviews-count">(174)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-container">
+            <img
+              src="assets/images/product-9.png"
+              alt="Cotton Slip"
+              class="product-card__img"
+            />
+            <button class="product-card__wishlist" aria-label="like">
+              <img src="assets/icons/heart.svg" alt="like" />
+            </button>
+          </div>
+
+          <div class="product-card__info">
+            <h3 class="product-card__name">Linen Flow</h3>
+            <span class="product-card__price">$999.00</span>
+            <p class="product-card__count">6 types of skirts available</p>
+            <div class="product-card__rating">
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <span class="reviews-count">(283)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-container">
+            <img
+              src="assets/images/product-10.png"
+              alt="Cotton Slip"
+              class="product-card__img"
+            />
+            <button class="product-card__wishlist" aria-label="like">
+              <img src="assets/icons/heart.svg" alt="like" />
+            </button>
+          </div>
+
+          <div class="product-card__info">
+            <h3 class="product-card__name">Sunray Skirt</h3>
+            <span class="product-card__price">$749.00</span>
+            <p class="product-card__count">6 types of skirts available</p>
+            <div class="product-card__rating">
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <img src="assets/icons/star-bold.svg" alt="star" />
+              <span class="reviews-count">(146)</span>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
   </body>
